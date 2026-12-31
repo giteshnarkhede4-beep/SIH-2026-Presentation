@@ -61,3 +61,6 @@ The SIH 2026 project presentation is available in this repository.
 ---
 
 *Developed as a Smart India Hackathon 2026 project idea by Team AgroSync.*
+## 📊 SIH 2026 Presentation
+
+[📄 View Crop Guard AI Presentation](./SIH2026-IDEA-Presentation-Format%20(1)%20(1)%20(3).pdf)
